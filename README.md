@@ -1,19 +1,36 @@
-# TaskFlow – Project Management Tool
+# 🚀 TaskFlow – Project Management Tool
 
-TaskFlow is a full-stack project management application that helps users organize projects, manage tasks, collaborate with team members, and communicate through task discussions.
+**TaskFlow** is a full-stack project management application designed to help users organize projects, manage tasks, collaborate with team members, and communicate through task discussions.
 
-## Features
+## 📸 Screenshots
 
-- **User Authentication** – Secure registration and login using JWT.
-- **Project Management** – Create, view, update, and delete projects.
-- **Task Management** – Create tasks and manage their status and priority.
-- **Kanban Workflow** – Organize tasks into To Do, In Progress, and Done.
-- **Team Collaboration** – Add team members to projects.
-- **Task Assignment** – Assign tasks to project members.
-- **Task Discussions** – Add comments and view discussion history.
-- **Database Integration** – Store application data using MySQL.
+### 1. Login & Registration
+![Login and Registration](screenshots/login.png)
 
-## Tech Stack
+### 2. Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### 3. Task Management Board
+![Task Board](screenshots/task-board.png)
+
+### 4. Team Management
+![Team Management](screenshots/team.png)
+
+### 5. Task Discussions
+![Task Discussions](screenshots/comments.png)
+
+## ✨ Features
+
+- 🔐 **User Authentication** – Secure registration and login using JWT.
+- 📁 **Project Management** – Create, view, update, and delete projects.
+- ✅ **Task Management** – Create tasks and manage their status and priority.
+- 📋 **Kanban Board** – Organize tasks into To Do, In Progress, and Done.
+- 👥 **Team Collaboration** – Add team members to projects.
+- 🎯 **Task Assignment** – Assign tasks to project members.
+- 💬 **Task Discussions** – Add comments and view discussion history.
+- 🗄️ **MySQL Integration** – Store application data securely.
+
+## 🛠️ Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -26,7 +43,7 @@ TaskFlow is a full-stack project management application that helps users organiz
 | Icons | Lucide React |
 | Version Control | Git, GitHub |
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 TaskFlow/
@@ -55,13 +72,14 @@ TaskFlow/
 │   │   └── main.jsx
 │   └── package.json
 │
+├── screenshots/
 ├── .gitignore
 └── README.md
 ```
 
-## Getting Started
+## ⚙️ Getting Started
 
-Follow these steps to run TaskFlow locally.
+Follow these instructions to run TaskFlow locally.
 
 ### 1. Clone the Repository
 
@@ -77,24 +95,22 @@ cd backend
 npm install
 ```
 
-Create a `.env` file using `.env.example` as a reference and configure your MySQL credentials and JWT secret.
+Create a `.env` file using `.env.example` as a reference. Configure your MySQL credentials and JWT secret.
 
 ### 3. Database Setup
 
 - Start your MySQL server.
 - Create a database named `taskflow_db`.
-- Create the required tables for users, projects, project members, tasks, and comments.
-- Configure the database credentials in `backend/.env`.
+- Create the required tables: users, projects, project_members, tasks, and comments.
+- Configure your database credentials in `backend/.env`.
 
-### 4. Start the Backend
+### 4. Start Backend
 
 ```bash
 npm start
 ```
 
-Backend runs at:
-
-`http://localhost:5000`
+Backend URL: `http://localhost:5000`
 
 ### 5. Frontend Setup
 
@@ -106,37 +122,35 @@ npm install
 npm run dev
 ```
 
-Frontend runs at:
+Frontend URL: `http://localhost:5173`
 
-`http://localhost:5173`
+## 📌 Application Modules
 
-## Application Modules
-
-- Authentication
-- Dashboard
+- User Authentication
+- Project Dashboard
 - Project Management
 - Task Management
 - Team Management
 - Task Assignment
 - Comments and Discussions
 
-## Future Improvements
+## 🔮 Future Improvements
 
 - Real-time notifications
 - WebSocket-based collaboration
 - File attachments for tasks
 - Advanced project analytics
-- Improved role-based permissions
+- Enhanced role-based permissions
 
-## Author
+## 👨‍💻 Author
 
 **Vaibhav Jain**
 
 BTech CSE Student | Java Developer | DSA Enthusiast
 
-GitHub: [Vaibhavj31](https://github.com/Vaibhavj31)
+- GitHub: [@Vaibhavj31](https://github.com/Vaibhavj31)
 
-## Repository
+## 🔗 Project Repository
 
 [TaskFlow – Project Management Tool](https://github.com/Vaibhavj31/TaskFlow-Project-Management-Tool)
 
