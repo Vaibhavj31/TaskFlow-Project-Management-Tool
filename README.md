@@ -5,19 +5,19 @@
 ## 📸 Screenshots
 
 ### 1. Login & Registration
-![Login and Registration](screenshots/login.png)
+![Login and Registration](screenshots/login.jpeg)
 
 ### 2. Dashboard
-![TaskFlow Dashboard](screenshots/dashboard.png)
+![TaskFlow Dashboard](screenshots/dashboard.jpeg)
 
 ### 3. Task Management Board
-![Task Board](screenshots/task-board.png)
+![Task Board](screenshots/task-board.jpeg)
 
 ### 4. Team Management
-![Team Management](screenshots/team.png)
+![Team Management](screenshots/team.jpeg)
 
 ### 5. Task Discussions
-![Task Discussions](screenshots/comments.png)
+![Task Discussions](screenshots/comments.jpeg)
 
 ## ✨ Features
 
