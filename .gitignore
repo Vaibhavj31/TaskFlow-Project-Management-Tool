@@ -1,0 +1,13 @@
+
+node_modules/
+.env
+.env.*
+!.env.example
+frontend/dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
+dist/
+*.log
+.DS_Store
+.vscode/
+.idea/
